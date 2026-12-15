@@ -1,7 +1,7 @@
 - title: A comparative study on concept drift detectors
   venue: Expert Systems with Applications
   year: 2014
-  citations: 296
+  citations: 298
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:YsMSGLbcyi4C
   authors:
   - PM Gonçalves Jr
@@ -21,7 +21,7 @@
 - title: A large-scale comparison of concept drift detectors
   venue: Information Sciences
   year: 2018
-  citations: 233
+  citations: 235
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:WF5omc3nYNoC
   authors:
   - RSM Barros
@@ -75,7 +75,7 @@
     in data streams
   venue: Information Sciences
   year: 2019
-  citations: 34
+  citations: 35
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:LkGwnXOMwfcC
   authors:
   - SGTC Santos
@@ -84,7 +84,7 @@
 - title: Optimizing the parameters of drift detection methods using a genetic algorithm
   venue: 2015 IEEE 27th International Conference on Tools with Artificial …
   year: 2015
-  citations: 26
+  citations: 27
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:roLk4NBRz8UC
   authors:
   - SGTC Santos
