@@ -1,7 +1,7 @@
 - title: A comparative study on concept drift detectors
   venue: Expert Systems with Applications
   year: 2014
-  citations: 298
+  citations: 299
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:YsMSGLbcyi4C
   authors:
   - PM Gonçalves Jr
@@ -11,7 +11,7 @@
 - title: 'RDDM: Reactive drift detection method'
   venue: Expert Systems with Applications
   year: 2017
-  citations: 287
+  citations: 288
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:eQOLeE2rZwMC
   authors:
   - RSM Barros
@@ -207,15 +207,6 @@
   - JJ de Oliveira Silva
   - RSM de Barros
   - SGT de Carvalho Santos
-- title: Evaluating k-NN in the Classification of Data Streams with Concept Drift
-  venue: arXiv e-prints
-  year: 2022
-  citations: 0
-  url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=V8uC2AkAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=V8uC2AkAAAAJ:u-x6o8ySG0sC
-  authors:
-  - R Souto Maior de Barros
-  - S Garrido Teixeira de Carvalho Santos
-  - '...'
 - title: Online boosting para problemas multiclasse
   venue: ''
   year: 2019
